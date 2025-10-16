@@ -1,0 +1,5 @@
+{
+  "name": "TruthGuard AI",
+  "description": "An AI-powered verification system that fact-checks claims against reliable sources and generates tailored, accessible counter-narratives for different audiences to combat misinformation.",
+  "requestFramePermissions": []
+}
